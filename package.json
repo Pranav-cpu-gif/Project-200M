@@ -1,0 +1,9 @@
+{
+  "name": "maurisync-sme-pos",
+  "version": "1.0.0",
+  "description": "MauriSync — Africa-First Offline POS & CRM for SMEs",
+  "scripts": {
+    "dev": "npx serve . --listen 5173",
+    "start": "npx serve ."
+  }
+}

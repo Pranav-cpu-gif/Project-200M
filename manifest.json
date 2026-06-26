@@ -1,0 +1,19 @@
+{
+  "name": "MauriSync SME POS",
+  "short_name": "MauriSync",
+  "description": "Offline-first Point of Sale & CRM for African SMEs",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#4f46e5",
+  "orientation": "any",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
